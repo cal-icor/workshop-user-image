@@ -6,8 +6,11 @@ channels:
 
 dependencies:
   # data science
+  - altair==6.3.0
   - huggingface_hub==1.4.1
+  - hvplot==0.13.0
   - llama-cpp-python==0.3.16
+  - polars==2.1.0
   - ipywidgets==8.1.8
 
   # pip installed packages, conda is preferred
