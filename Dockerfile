@@ -1,4 +1,4 @@
-FROM us-central1-docker.pkg.dev/cal-icor-hubs/user-images/base-python-image:de9cb6c5e89e
+FROM us-central1-docker.pkg.dev/cal-icor-hubs/user-images/base-python-image:da1370811243
 
 ENV NB_USER=jovyan
 
